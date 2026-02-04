@@ -36,7 +36,7 @@ class HomePage extends StatelessWidget {
                             decoration: BoxDecoration(
                               color: Colors.white,
                               image: DecorationImage(
-                                image: Image.network('https://i.ytimg.com/vi/9WpBf2O7whw/maxresdefault.jpg').image,
+                                image: Image.network('https://i.ytimg.com/vi/WGoM7M6W93g/maxresdefault.jpg').image,
                                 fit: BoxFit.cover,
                               ),
                               borderRadius: BorderRadius.circular(8),
@@ -112,7 +112,7 @@ class HomePage extends StatelessWidget {
                             decoration: BoxDecoration(
                               color: Colors.white,
                               image: DecorationImage(
-                                image: Image.network('https://i.ytimg.com/vi/c-4iMPEIY8o/maxresdefault.jpg').image,
+                                image: Image.network('https://tse4.mm.bing.net/th/id/OIP.uCIL9JdcOa30kIj6V-gT0gAAAA?cb=defcachec2&rs=1&pid=ImgDetMain&o=7&rm=3').image,
                                 fit: BoxFit.cover,
                               ),
                               borderRadius: BorderRadius.circular(8),
@@ -188,7 +188,7 @@ class HomePage extends StatelessWidget {
                             decoration: BoxDecoration(
                               color: Colors.white,
                               image: DecorationImage(
-                                image: Image.network('https://i.ytimg.com/vi/vJA2r99WzQI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgNihCMA8=&rs=AOn4CLB9K8soqUU6vnxTzwcs-Xu2wLjjpA').image,
+                                image: Image.network('https://i.ytimg.com/vi/oQURMmaMQ1U/maxresdefault.jpg').image,
                                 fit: BoxFit.cover,
                               ),
                               borderRadius: BorderRadius.circular(8),
@@ -264,7 +264,7 @@ class HomePage extends StatelessWidget {
                             decoration: BoxDecoration(
                               color: Colors.white,
                               image: DecorationImage(
-                                image: Image.network('https://i.ytimg.com/vi/VRtr6dHXua4/maxresdefault.jpg').image,
+                                image: Image.network('https://tse3.mm.bing.net/th/id/OIP.DS-aFeYiJn1NukbB11LvLgAAAA?cb=defcachec2&rs=1&pid=ImgDetMain&o=7&rm=3').image,
                                 fit: BoxFit.cover,
                               ),
                               borderRadius: BorderRadius.circular(8),
@@ -421,7 +421,7 @@ class HomePage extends StatelessWidget {
                   decoration: BoxDecoration(
                     color: Colors.white,
                     image: DecorationImage(
-                      image: Image.network("https://i.scdn.co/image/ab67616d0000b273227edcd51b6622cdcbe9f43c").image,
+                      image: Image.network("https://i.ytimg.com/vi/9Zj0JOHJR-s/maxresdefault.jpg").image,
                       fit: BoxFit.cover,
                     ),
                     borderRadius: BorderRadius.circular(8),
