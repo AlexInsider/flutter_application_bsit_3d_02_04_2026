@@ -345,7 +345,7 @@ class HomePage extends StatelessWidget {
                   decoration: BoxDecoration(
                     color: Colors.white,
                     image: DecorationImage(
-                      image: Image.network("https://i.ytimg.com/vi/NUjwod_SiL8/maxresdefault.jpg").image,
+                      image: Image.network("https://i.ytimg.com/vi/xPfMb50dsOk/maxresdefault.jpg").image,
                       fit: BoxFit.cover,
                     ),
                     borderRadius: BorderRadius.circular(8),
@@ -372,7 +372,7 @@ class HomePage extends StatelessWidget {
                             child: Padding(
                               padding: EdgeInsets.only(right: 24, left: 24),
                               child: Text(
-                                "Dream",
+                                "The Living Tombstone",
                                 style: TextStyle(
                                   fontSize: 24,
                                   fontWeight: FontWeight.bold,
@@ -395,7 +395,7 @@ class HomePage extends StatelessWidget {
                                   child: Padding(
                                     padding: EdgeInsets.only(right: 18, left: 18), 
                                     child: Text(
-                                      "Paranoid",
+                                      "Discord",
                                       style: TextStyle(
                                         fontSize: 16,
                                         fontWeight: FontWeight.w400,
@@ -421,7 +421,7 @@ class HomePage extends StatelessWidget {
                   decoration: BoxDecoration(
                     color: Colors.white,
                     image: DecorationImage(
-                      image: Image.network("https://i.ytimg.com/vi/7uecZubXfdM/maxresdefault.jpg").image,
+                      image: Image.network("https://i.scdn.co/image/ab67616d0000b273227edcd51b6622cdcbe9f43c").image,
                       fit: BoxFit.cover,
                     ),
                     borderRadius: BorderRadius.circular(8),
@@ -448,7 +448,7 @@ class HomePage extends StatelessWidget {
                             child: Padding(
                               padding: EdgeInsets.only(right: 24, left: 24),
                               child: Text(
-                                "Dream",
+                                "The Living Tombstone",
                                 style: TextStyle(
                                   fontSize: 24,
                                   fontWeight: FontWeight.bold,
@@ -471,7 +471,7 @@ class HomePage extends StatelessWidget {
                                   child: Padding(
                                     padding: EdgeInsets.only(right: 18, left: 18), 
                                     child: Text(
-                                      "Invincible (Like U)",
+                                      "My Ordinary Life",
                                       style: TextStyle(
                                         fontSize: 16,
                                         fontWeight: FontWeight.w400,
